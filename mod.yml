@@ -1,0 +1,264 @@
+title: KH1 Keyblades With Effects
+author: Zurph
+description: Imports KH1's keyblades into KH2, complete with their original effects.
+assets:
+#MODELS:
+assets:
+- name: obj\W_EX010_M0.mdlx #One-Winged Angel
+  method: copy
+  source:
+  - name: obj\W_EX010_M0.mdlx
+- name: obj\W_EX010_M0_NM.mdlx #One-Winged Angel
+  method: copy
+  source:
+  - name: obj\W_EX010_M0_NM.mdlx
+- name: obj\W_EX010_M0_TR.mdlx #One-Winged Angel
+  method: copy
+  source:
+  - name: obj\W_EX010_M0_TR.mdlx
+- name: obj\W_EX010_M0_WI.mdlx #One-Winged Angel
+  method: copy
+  source:
+  - name: obj\W_EX010_M0_WI.mdlx
+#PAX
+- name: obj/W_EX010_M0.a.fm #One Winged Angel PAX: PS2
+  platform: ps2
+  method: binarc
+  source:
+  - name: w_ex
+    type: pax
+    method: copy
+    source:
+    - name: pax/M0.pax
+- name: obj/W_EX010_M0_NM.a.fm
+  platform: ps2
+  method: binarc
+  source:
+  - name: w_ex
+    type: pax
+    method: copy
+    source:
+    - name: pax/M0.pax
+- name: obj/W_EX010_M0_TR.a.fm
+  platform: ps2
+  method: binarc
+  source:
+  - name: w_ex
+    type: pax
+    method: copy
+    source:
+    - name: pax/M0.pax
+- name: obj/W_EX010_M0_WI.a.fm
+  platform: ps2
+  method: binarc
+  source:
+  - name: w_ex
+    type: pax
+    method: copy
+    source:
+    - name: pax/M0.pax
+- name: obj/W_EX010_M0.a.us #One Winged Angel PAX: PC
+  platform: pc
+  method: binarc
+  source:
+  - name: w_ex
+    type: pax
+    method: copy
+    source:
+    - name: pax/M0.pax
+- name: obj/W_EX010_M0_NM.a.us
+  platform: pc
+  method: binarc
+  source:
+  - name: w_ex
+    type: pax
+    method: copy
+    source:
+    - name: pax/M0.pax
+- name: obj/W_EX010_M0_TR.a.us
+  platform: pc
+  method: binarc
+  source:
+  - name: w_ex
+    type: pax
+    method: copy
+    source:
+    - name: pax/M0.pax
+- name: obj/W_EX010_M0_WI.a.us
+  platform: pc
+  method: binarc
+  source:
+  - name: w_ex
+    type: pax
+    method: copy
+    source:
+    - name: pax/M0.pax
+#One-Winged Angel: PAX (Regular/Halloween/Tron/Timeless)
+- name: remastered\obj\W_EX010_M0.a.us\se\obj\se524
+  platform: pc
+  method: copy
+  source:
+  - name: remastered\obj\W_EX010_M0.a.us\se\obj\se524
+- name: remastered\obj\W_EX010_M0.a.us\-0.dds
+  platform: pc
+  method: copy
+  source:
+  - name: remastered\obj\W_EX010_M0.a.us\-0.dds
+- name: remastered\obj\W_EX010_M0.a.us\-1.dds
+  platform: pc
+  method: copy
+  source:
+  - name: remastered\obj\W_EX010_M0.a.us\-1.dds
+- name: remastered\obj\W_EX010_M0.a.us\-2.dds
+  platform: pc
+  method: copy
+  source:
+  - name: remastered\obj\W_EX010_M0.a.us\-2.dds
+- name: remastered\obj\W_EX010_M0.a.us\-3.dds
+  platform: pc
+  method: copy
+  source:
+  - name: remastered\obj\W_EX010_M0.a.us\-3.dds
+- name: remastered\obj\W_EX010_M0.a.us\-4.dds
+  platform: pc
+  method: copy
+  source:
+  - name: remastered\obj\W_EX010_M0.a.us\-4.dds
+- name: remastered\obj\W_EX010_M0_NM.a.us\se\obj\se524
+  platform: pc
+  method: copy
+  source:
+  - name: remastered\obj\W_EX010_M0.a.us\se\obj\se524
+- name: remastered\obj\W_EX010_M0_NM.a.us\-0.dds
+  platform: pc
+  method: copy
+  source:
+  - name: remastered\obj\W_EX010_M0.a.us\-0.dds
+- name: remastered\obj\W_EX010_M0_NM.a.us\-1.dds
+  platform: pc
+  method: copy
+  source:
+  - name: remastered\obj\W_EX010_M0.a.us\-1.dds
+- name: remastered\obj\W_EX010_M0_NM.a.us\-2.dds
+  platform: pc
+  method: copy
+  source:
+  - name: remastered\obj\W_EX010_M0.a.us\-2.dds
+- name: remastered\obj\W_EX010_M0_NM.a.us\-3.dds
+  platform: pc
+  method: copy
+  source:
+  - name: remastered\obj\W_EX010_M0.a.us\-3.dds
+- name: remastered\obj\W_EX010_M0_NM.a.us\-4.dds
+  platform: pc
+  method: copy
+  source:
+  - name: remastered\obj\W_EX010_M0.a.us\-4.dds
+- name: remastered\obj\W_EX010_M0_TR.a.us\se\obj\se524
+  platform: pc
+  method: copy
+  source:
+  - name: remastered\obj\W_EX010_M0.a.us\se\obj\se524
+- name: remastered\obj\W_EX010_M0_TR.a.us\-0.dds
+  platform: pc
+  method: copy
+  source:
+  - name: remastered\obj\W_EX010_M0.a.us\-0.dds
+- name: remastered\obj\W_EX010_M0_TR.a.us\-1.dds
+  platform: pc
+  method: copy
+  source:
+  - name: remastered\obj\W_EX010_M0.a.us\-1.dds
+- name: remastered\obj\W_EX010_M0_TR.a.us\-2.dds
+  platform: pc
+  method: copy
+  source:
+  - name: remastered\obj\W_EX010_M0.a.us\-2.dds
+- name: remastered\obj\W_EX010_M0_TR.a.us\-3.dds
+  platform: pc
+  method: copy
+  source:
+  - name: remastered\obj\W_EX010_M0.a.us\-3.dds
+- name: remastered\obj\W_EX010_M0_TR.a.us\-4.dds
+  platform: pc
+  method: copy
+  source:
+  - name: remastered\obj\W_EX010_M0.a.us\-4.dds
+- name: remastered\obj\W_EX010_M0_WI.a.us\se\obj\se524
+  platform: pc
+  method: copy
+  source:
+  - name: remastered\obj\W_EX010_M0.a.us\se\obj\se524
+- name: remastered\obj\W_EX010_M0_WI.a.us\-0.dds
+  platform: pc
+  method: copy
+  source:
+  - name: remastered\obj\W_EX010_M0.a.us\-0.dds
+- name: remastered\obj\W_EX010_M0_WI.a.us\-1.dds
+  platform: pc
+  method: copy
+  source:
+  - name: remastered\obj\W_EX010_M0.a.us\-1.dds
+- name: remastered\obj\W_EX010_M0_WI.a.us\-2.dds
+  platform: pc
+  method: copy
+  source:
+  - name: remastered\obj\W_EX010_M0.a.us\-2.dds
+- name: remastered\obj\W_EX010_M0_WI.a.us\-3.dds
+  platform: pc
+  method: copy
+  source:
+  - name: remastered\obj\W_EX010_M0.a.us\-3.dds
+- name: remastered\obj\W_EX010_M0_WI.a.us\-4.dds
+  platform: pc
+  method: copy
+  source:
+  - name: remastered\obj\W_EX010_M0.a.us\-4.dds
+#One-Winged Angel: Models
+- name: remastered\obj\W_EX010_M0.mdlx\-0.dds
+  platform: pc
+  method: copy
+  source:
+  - name: remastered\obj\W_EX010_M0.mdlx\-0.dds
+- name: remastered\obj\W_EX010_M0_NM.mdlx\-0.dds
+  platform: pc
+  method: copy
+  source:
+  - name: remastered\obj\W_EX010_M0_NM.mdlx\-0.dds
+- name: remastered\obj\W_EX010_M0_TR.mdlx\-0.dds
+  platform: pc
+  method: copy
+  source:
+  - name: remastered\obj\W_EX010_M0_TR.mdlx\-0.dds
+- name: remastered\obj\W_EX010_M0_WI.mdlx\-0.dds
+  platform: pc
+  method: copy
+  source:
+  - name: remastered\obj\W_EX010_M0_WI.mdlx\-0.dds
+#PC Itempic
+- name: remastered\itempic\item-063.imd\-0.dds
+  platform: pc
+  method: copy
+  source:
+  - name: remastered\itempic\item-063.imd\-0.dds
+#PS2 Itempic
+- name: itempic\item-063.imd
+  method: copy
+  source:
+  - name: itempic\item-063.imd
+#TEXT CHANGES
+- name: msg/jp/sys.bar
+  multi:
+  - name: msg/us/sys.bar
+  - name: msg/fr/sys.bar
+  - name: msg/gr/sys.bar
+  - name: msg/it/sys.bar
+  - name: msg/sp/sys.bar
+  method: binarc
+  source:
+  - name: sys
+    type: list
+    method: kh2msg
+    source:
+    - name: msg/sys.yml
+      language: en
